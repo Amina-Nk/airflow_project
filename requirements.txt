@@ -1,0 +1,4 @@
+pandas
+apache-airflow[postgres,s3]==2.7.2
+boto3
+
